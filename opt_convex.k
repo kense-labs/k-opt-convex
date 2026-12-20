@@ -1,7 +1,7 @@
 namespace opt_convex;
 
 import std;
-import .internal.core;
+import .internal.opt_convex_core;
 
 struct ConvexModel {
     terms:   i64 = 0,
@@ -38,5 +38,5 @@ fn add_objective(m: ConvexModel&, quad: f64, lin: f64, offset: f64) -> ModelStat
         return ModelStatus { ok: true, rc: 0, x_star: 0.0, min_value: m.total_c };
     }
     let xs = -m.total_b / m.total_q;
-    return ModelStatus { ok: true, rc: 0, x_star: xs, min_value: core::quad_value(m.total_q, m.total_b, m.total_c, xs) };
+    return ModelStatus { ok: true, rc: 0, x_star: xs, min_value: opt_convex_core::quad_value(m.total_q, m.total_b, m.total_c, xs) };
 }

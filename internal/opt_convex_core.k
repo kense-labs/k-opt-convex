@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_convex_core;
 
 import std;
 
