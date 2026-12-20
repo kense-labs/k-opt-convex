@@ -1,6 +1,6 @@
 # k-opt-convex
 
-K1667 · 凸建模接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1667 · 凸建模接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 严格遵循 DCP 凸性规则的凸优化问题构造器，累加正定二次项与线性项并即时求解全局极小值。
 
@@ -11,7 +11,7 @@ K1667 · 凸建模接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_convex;`：
 
 ```sh
-k add kense-labs/k-opt-convex --version "^0.1.0"
+k add kense-labs/k-opt-convex --version "^0.1.1"
 k lock
 k audit
 ```
