@@ -17,13 +17,13 @@ struct ModelStatus {
     min_value: f64  = 0.0,
 }
 
-fn convex_diagnostic(rc: i64) -> const u8[:] {
+inline fn convex_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "non-convex term (quad < 0) rejected by DCP"; }
     return "unbounded linear objective (total_q == 0)";
 }
 
-fn add_objective(m: ConvexModel&, quad: f64, lin: f64, offset: f64) -> ModelStatus {
+inline fn add_objective(m: ConvexModel&, quad: f64, lin: f64, offset: f64) -> ModelStatus {
     if quad < 0.0 {
         return ModelStatus { ok: false, rc: 1, .. };
     }
